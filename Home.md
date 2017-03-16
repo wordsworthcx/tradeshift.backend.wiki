@@ -44,10 +44,27 @@ Totally 5.5 days resource was consumed by this project.
 When you load the website page, a google map located at an initial location of "San Francisco" will be displayed. Anyway, the initial location can be changed and stored.
 
 ### Search  
-You can select a location type out of "All", "Establishments", "Addresses" and "Geocodes". You have to select a search radius. When you input the address, an auto-completed and recommended list of addresses will be displayed. You can select one address from the list and execute the search.
+You can select a location type out of "All", "Establishments", "Addresses" and "Geocodes". You have to select a search radius. When you input the address, an auto-completed and recommended list of addresses will be displayed. You can select one address from the list and execute the search.  
 
 ### Result Display  
-All mobile food facilities within the area with the address you input as a center and the search radius you selected as a radius will be displayed on the map. The map zoom will be auto-changed based on the search radius to give a best view.
+All mobile food facilities within the area with the address you input as a center and the search radius you selected as a radius will be displayed on the map. The map zoom will be auto-changed based on the search radius to give a best view.  
+Each result will be displayed as a marker, you can click the marker to get more details of the marker.  
+Each time you search a different address or with a new radius, all markers on the map will be reloaded and the map zoom will also be updated to give a best view.
+
+## Test Cases
+The following test data will give out gradually declined results.  
+
+    address: 3000 3rd Street, San Francisco, CA, United States
+    radius: 1, 5, 7
+
+    address: Taraval Street, San Francisco, CA, United States
+    radius: 1, 3, 7
+
+    address: 3007 20th Avenue, San Francisco, CA, United States
+    radius: 1, 2, 3, 7, 9
+
+    address: SSF Centennial Trail, South San Francisco, CA, United States
+    radius: 1, 7, 15
 
 ## Open Issues
 ### Cache  
