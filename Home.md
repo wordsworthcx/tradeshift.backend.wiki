@@ -77,13 +77,13 @@ The customized cache is very simple and does not think too much of multithreadin
 Using a datastore will make things more complicated. That means I have to build a datastore myself or rent a cloud datastore. Definitely, that will bring up a lot of work.
 
 ### Concurrency 
-**We don't need to take account of this for now at least. And there is too much to talk about this.**
+We don't need to take account of this for now at least. And there is too much to talk about this.
 
 ### Distribution 
-**We don't need to take account of this for now at least. And there is too much to talk about this.**
+We don't need to take account of this for now at least. And there is too much to talk about this.
 
 ### Latency & Capacity
-**We don't need to take account of this for now at least. And there is too much to talk about this.**
+We don't need to take account of this for now at least. And there is too much to talk about this.
 
 ### Security
 No security policy was implemented in this project for now.
