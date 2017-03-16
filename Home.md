@@ -19,7 +19,8 @@ Totally 5.5 days resource was consumed by this project.
 2 days were spent on implementation of back end and front end.  
 1 day was spent on unit and integration test.   
 0.5 day was spent on setup and design.   
-2 days were spent on all problems about Google App Engine, which was beyond my expectation.
+2 days were spent on all problems about Google App Engine, which was beyond my expectation.  
+The project covers totally ***2702*** lines code.
 
 ## Architecture
 ### Framework & Env:  
