@@ -82,6 +82,21 @@ Using a datastore will make things more complicated. That means I have to build 
 ### Distribution 
 **We don't need to take account of this for now at least. And there is too much to talk about this.**
 
+### Latency & Capacity
+**We don't need to take account of this for now at least. And there is too much to talk about this.**
+
+### Security
+**No security policy was implemented in this project for now.**
+
+### Log & Exception Handler
+**Standard log and exception handler was implemented in this project.**
+
+### Test   
+**Unit test, integration test, system test, performance test.**
+
+### Architecture & Design
+**I definitely believe that the project can be designed better.**
+
 ### Google App Engine  
 Google App Engine has a strict security policy on your code and limited usage of JDK classes.  
 For now, Google App Engine can only support java no more than 7.  
