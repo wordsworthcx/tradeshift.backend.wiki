@@ -45,11 +45,11 @@ The project covers totally ***2702*** lines code.
 When you load the website page, a google map located at an initial location of "San Francisco" will be displayed. Anyway, the initial location can be changed and stored.
 
 ### Search  
-You can select a location type out of "All", "Establishments", "Addresses" and "Geocodes". You have to select a search radius. When you input the address, an auto-completed and recommended list of addresses will be displayed. You can select one address from the list and execute the search.  
+You can select a location type out of "All", "Establishments", "Addresses" and "Geocodes". You have to select a search radius. When you input the address, an auto-completed and recommended list of addresses will be displayed. You can select one from the list and execute the search.  
 
 ### Result Display  
 All mobile food facilities within the area with the address you input as a center and the search radius you selected as a radius will be displayed on the map. The map zoom will be auto-changed based on the search radius to give a best view.  
-Each result will be displayed as a marker, you can click the marker to get more details of the marker.  
+Each result will be displayed as a marker, you can click the marker to get more details.  
 Each time you search a different address or with a new radius, all markers on the map will be reloaded and the map zoom will also be updated to give a best view.
 
 ## Test Cases
@@ -70,7 +70,7 @@ The following test data will give out gradually declined results.
 ## Open Issues
 ### Cache  
 **All mobile food facilities retrieved from the external RESTful service will be stored locally in the *customized cache***.  
-The customized cache is very simple and does not think too much of multithreading neither distribution. These problems are what we can do something to improve the project.
+The customized cache is very simple and does not think too much of multithreading neither distribution. These problems are what we can do to improve the project.
 
 ### Data Store  
 **Why do I not use a data store instead of request a restful service?**  
