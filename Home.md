@@ -23,17 +23,6 @@ Totally 5.5 days resource was consumed by this project.
 The project covers totally ***2702*** lines code.
 
 ## Architecture
-### Framework & Env:  
-
-    Spring MVC;
-    HTML + Jquery + Google Map;
-    JDK 1.7;
-    
-### Build tools:
-
-    Maven;
-    Google App Engine;
-
 ### Workflow:  
 ![workflow diagram](https://cloud.githubusercontent.com/assets/23112701/23986324/81fa7c7e-0a5e-11e7-9c49-13053c535406.png)
 
